@@ -1,0 +1,255 @@
+{
+  "name": "Midnight Peacock",
+  "description": "A dark peacock-feather theme with luminous turquoise, emerald green, and violet-magenta accents.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "OpenAI"
+    }
+  ],
+  "semanticColors": {
+    "ANDROID_RIPPLE": [
+      "#168F91"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#16C7D0"
+    ],
+    "BACKGROUND_MENTIONED": [
+      "#42B8C322"
+    ],
+    "BACKGROUND_MENTIONED_HOVER": [
+      "#19C5CF66"
+    ],
+    "BACKGROUND_MESSAGE_HOVER": [
+      "#103A3C"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#103A3C"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#0A292B"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#145052"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#176568"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#05090B"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#071316"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#0C4055"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#05090B"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#071316"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#0B1D20"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#030607"
+    ],
+    "BADGE_BRAND_BG": [
+      "#19C5CF"
+    ],
+    "BADGE_BRAND_TEXT": [
+      "#030607"
+    ],
+    "BORDER_FAINT": [
+      "#1B4C4B"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#0B1D20CC"
+    ],
+    "CARD_PRIMARY_PRESSED_BG": [
+      "#145052"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#071316"
+    ],
+    "CHANNEL_ICON": [
+      "#66DDE0"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#A5F2E8"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#0B1D20"
+    ],
+    "CHAT_BACKGROUND": [
+      "#05090B"
+    ],
+    "EMBED_BACKGROUND": [
+      "#0B1D20CC"
+    ],
+    "HEADER_PRIMARY": [
+      "#E9FFFA"
+    ],
+    "HEADER_SECONDARY": [
+      "#8BCBC5"
+    ],
+    "INPUT_BACKGROUND": [
+      "#0B1D20"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#75DDA7"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#54E6D7"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#4D7978"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#A5F2E8"
+    ],
+    "MENTION_BACKGROUND": [
+      "#8B36B733"
+    ],
+    "MENTION_FOREGROUND": [
+      "#E1A5F5"
+    ],
+    "TEXT_DANGER": [
+      "#FF9BB7"
+    ],
+    "TEXT_LINK": [
+      "#49DDE0"
+    ],
+    "TEXT_NORMAL": [
+      "#D8F7F2"
+    ],
+    "TEXT_MUTED": [
+      "#779A96"
+    ],
+    "TEXT_PRIMARY": [
+      "#E9FFFA"
+    ],
+    "THREAD_CHANNEL_SPINE": [
+      "#19C5CF"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#05090B"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#071316"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#030607"
+    ],
+    "BG_MOD_FAINT": [
+      "#103A3C"
+    ],
+    "BG_MOD_STRONG": [
+      "#176568"
+    ],
+    "BG_MOD_SUBTLE": [
+      "#19C5CF22"
+    ],
+    "BG_SURFACE_RAISED": [
+      "#0B1D20"
+    ],
+    "REDESIGN_CHANNEL_CATEGORY_NAME_TEXT": [
+      "#75DDA7"
+    ],
+    "REDESIGN_CHANNEL_NAME_TEXT": [
+      "#D8F7F2"
+    ],
+    "REDESIGN_CHAT_INPUT_BACKGROUND": [
+      "#0B1D20"
+    ],
+    "REDESIGN_BUTTON_PRIMARY_BACKGROUND": [
+      "#078F88"
+    ],
+    "REDESIGN_BUTTON_PRIMARY_TEXT": [
+      "#F0FFFF"
+    ],
+    "REDESIGN_INPUT_CONTROL_SELECTED": [
+      "#19C5CF"
+    ],
+    "SPOILER_HIDDEN_BACKGROUND": [
+      "#103A3C"
+    ],
+    "SPOILER_REVEALED_BACKGROUND": [
+      "#0B1D20"
+    ],
+    "STATUS_DANGER": [
+      "#F08AAE"
+    ],
+    "STATUS_OFFLINE": [
+      "#526765"
+    ],
+    "STATUS_WARNING": [
+      "#75DDA7"
+    ]
+  },
+  "rawColors": {
+    "PRIMARY_100": "#E9FFFA",
+    "PRIMARY_200": "#D8F7F2",
+    "PRIMARY_300": "#A5F2E8",
+    "PRIMARY_330": "#A5F2E8CC",
+    "PRIMARY_360": "#54E6D7",
+    "PRIMARY_400": "#49DDE0",
+    "PRIMARY_460": "#19C5CF",
+    "PRIMARY_500": "#078F88",
+    "PRIMARY_530": "#176568",
+    "PRIMARY_600": "#103A3C",
+    "PRIMARY_630": "#0A292B",
+    "PRIMARY_645": "#0B1D20",
+    "PRIMARY_660": "#071316",
+    "PRIMARY_700": "#05090B",
+    "PRIMARY_730": "#030607",
+    "PRIMARY_800": "#041D2B",
+    "BRAND_260": "#A5F2E8",
+    "BRAND_300": "#54E6D7",
+    "BRAND_330": "#49DDE0",
+    "BRAND_345": "#66D0D5",
+    "BRAND_360": "#19C5CF",
+    "BRAND_400": "#19C5CF",
+    "BRAND_430": "#2FA5B2",
+    "BRAND_460": "#078F88",
+    "BRAND_500": "#078F88",
+    "BRAND_530": "#1A7180",
+    "BRAND_560": "#176568",
+    "BRAND_600": "#103A3C",
+    "BRAND_630": "#0A292B",
+    "BRAND_660": "#0B1D20",
+    "BRAND_700": "#05090B",
+    "BLUE_260": "#E1A5F5",
+    "BLUE_300": "#C17AE0",
+    "BLUE_330": "#A85CCB",
+    "BLUE_345": "#9148B6",
+    "BLUE_360": "#8B36B7",
+    "BLUE_400": "#8B36B7",
+    "BLUE_430": "#713794",
+    "BLUE_460": "#5B2D78",
+    "BLUE_500": "#45235D",
+    "YELLOW_260": "#D7FFE8",
+    "YELLOW_300": "#75DDA7",
+    "YELLOW_330": "#A9E9C0",
+    "YELLOW_345": "#7BCB9E",
+    "YELLOW_360": "#55B782",
+    "YELLOW_400": "#399A70",
+    "GREEN_260": "#D8F7F2",
+    "GREEN_300": "#A5F2E8",
+    "GREEN_330": "#49DDE0",
+    "GREEN_345": "#19C5CF",
+    "GREEN_360": "#078F88",
+    "GREEN_400": "#1A7180",
+    "WHITE_630": "#E9FFFA",
+    "BLACK_460": "#030607",
+    "GUILD_BOOSTING_BLUE": "#078F88",
+    "GUILD_BOOSTING_BLUE_FOR_GRADIENTS": "#103A3C",
+    "GUILD_BOOSTING_PINK": "#E1A5F5",
+    "GUILD_BOOSTING_PURPLE": "#8B36B7",
+    "GUILD_BOOSTING_PURPLE_FOR_GRADIENTS": "#45235D",
+    "PREMIUM_PERK_PINK": "#E1A5F5"
+  },
+  "spec": 2
+}
